@@ -1,0 +1,147 @@
+2026-05-25T12:58:52.521+07:00  INFO 5096 --- [RestApi_Category_Product] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-25T12:58:52.524+07:00  INFO 5096 --- [RestApi_Category_Product] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-25T12:58:52.526+07:00  INFO 5096 --- [RestApi_Category_Product] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-05-25T12:59:07.484+07:00 ERROR 5096 --- [RestApi_Category_Product] [http-nio-8080-exec-3] r.demo.service.impl.CategoryServiceImpl  : Nguyễn Mạnh Cường - FIND - Danh mục 1000 không tồn tại!
+2026-05-25T12:59:07.496+07:00 ERROR 5096 --- [RestApi_Category_Product] [http-nio-8080-exec-3] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.util.NoSuchElementException: Không tồn tại danh mục: 1000] with root cause
+
+java.util.NoSuchElementException: Không tồn tại danh mục: 1000
+	at ra.demo.service.impl.CategoryServiceImpl.lambda$getCategoryById$0(CategoryServiceImpl.java:33) ~[main/:na]
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403) ~[na:na]
+	at ra.demo.service.impl.CategoryServiceImpl.getCategoryById(CategoryServiceImpl.java:30) ~[main/:na]
+	at ra.demo.controller.CategoryController.getCategoryById(CategoryController.java:38) ~[main/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622) ~[tomcat-embed-core-11.0.21.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.7.jar:7.0.7]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.21.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.7.jar:7.0.7]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.21.jar:11.0.21]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2026-05-25T13:01:03.250+07:00  INFO 5096 --- [RestApi_Category_Product] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-05-25T13:01:03.252+07:00  INFO 5096 --- [RestApi_Category_Product] [Thread-9] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T13:01:03.466+07:00  INFO 5096 --- [RestApi_Category_Product] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T13:01:03.468+07:00  INFO 5096 --- [RestApi_Category_Product] [Thread-9] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T13:01:03.468+07:00  INFO 5096 --- [RestApi_Category_Product] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-05-25T13:01:03.472+07:00  INFO 5096 --- [RestApi_Category_Product] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-05-25T13:01:03.545+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] r.d.RestApiCategoryProductApplication    : Starting RestApiCategoryProductApplication using Java 17.0.18 with PID 5096 (D:\RIKKEI\LOP HOC\K24_PTIT\CNTT2\5. Java Webservices\Session 09\RestApi_Category_Product\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\K24_PTIT\CNTT2\5. Java Webservices\Session 09\RestApi_Category_Product)
+2026-05-25T13:01:03.546+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] r.d.RestApiCategoryProductApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T13:01:03.661+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T13:01:03.671+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 2 JPA repository interfaces.
+2026-05-25T13:01:03.726+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T13:01:03.727+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T13:01:03.727+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T13:01:03.745+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 198 ms
+2026-05-25T13:01:03.767+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T13:01:03.804+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T13:01:03.804+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-05-25T13:01:03.814+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@57d000bc
+2026-05-25T13:01:03.814+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-05-25T13:01:03.815+07:00  WARN 5096 --- [RestApi_Category_Product] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T13:01:03.817+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_cntt2_cat_pro?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: db_cntt2_cat_pro/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T13:01:03.859+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T13:01:03.877+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T13:01:03.927+07:00  WARN 5096 --- [RestApi_Category_Product] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T13:01:03.996+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T13:01:03.998+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] r.d.RestApiCategoryProductApplication    : Started RestApiCategoryProductApplication in 0.475 seconds (process running for 300.071)
+2026-05-25T13:01:03.999+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-05-25T13:01:19.577+07:00  INFO 5096 --- [RestApi_Category_Product] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-05-25T13:01:19.579+07:00  INFO 5096 --- [RestApi_Category_Product] [Thread-13] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T13:01:19.841+07:00  INFO 5096 --- [RestApi_Category_Product] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T13:01:19.845+07:00  INFO 5096 --- [RestApi_Category_Product] [Thread-13] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T13:01:19.846+07:00  INFO 5096 --- [RestApi_Category_Product] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-05-25T13:01:19.849+07:00  INFO 5096 --- [RestApi_Category_Product] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-05-25T13:01:19.926+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] r.d.RestApiCategoryProductApplication    : Starting RestApiCategoryProductApplication using Java 17.0.18 with PID 5096 (D:\RIKKEI\LOP HOC\K24_PTIT\CNTT2\5. Java Webservices\Session 09\RestApi_Category_Product\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\K24_PTIT\CNTT2\5. Java Webservices\Session 09\RestApi_Category_Product)
+2026-05-25T13:01:19.926+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] r.d.RestApiCategoryProductApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T13:01:20.041+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T13:01:20.053+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 2 JPA repository interfaces.
+2026-05-25T13:01:20.113+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T13:01:20.113+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T13:01:20.114+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T13:01:20.132+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 204 ms
+2026-05-25T13:01:20.154+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T13:01:20.189+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T13:01:20.190+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-05-25T13:01:20.200+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2e47a570
+2026-05-25T13:01:20.200+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-05-25T13:01:20.201+07:00  WARN 5096 --- [RestApi_Category_Product] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T13:01:20.202+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_cntt2_cat_pro?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: db_cntt2_cat_pro/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T13:01:20.238+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T13:01:20.251+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T13:01:20.299+07:00  WARN 5096 --- [RestApi_Category_Product] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T13:01:20.367+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T13:01:20.368+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] r.d.RestApiCategoryProductApplication    : Started RestApiCategoryProductApplication in 0.465 seconds (process running for 316.441)
+2026-05-25T13:01:20.369+07:00  INFO 5096 --- [RestApi_Category_Product] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-05-25T13:01:25.305+07:00  INFO 5096 --- [RestApi_Category_Product] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-25T13:01:25.306+07:00  INFO 5096 --- [RestApi_Category_Product] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-25T13:01:25.306+07:00  INFO 5096 --- [RestApi_Category_Product] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-25T13:01:25.476+07:00  INFO 5096 --- [RestApi_Category_Product] [http-nio-8080-exec-2] ra.demo.controller.CategoryController    : Nguyễn Văn Cường - GET  - Lấy được 7 danh mục sản phẩm!
+2026-05-25T13:01:25.492+07:00  WARN 5096 --- [RestApi_Category_Product] [http-nio-8080-exec-2] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2026-05-25T13:01:44.116+07:00  INFO 5096 --- [RestApi_Category_Product] [http-nio-8080-exec-3] ra.demo.controller.CategoryController    : Nguyễn Văn Cường - GET  - Lấy được 7 danh mục sản phẩm!
+2026-05-25T13:03:30.078+07:00  INFO 5096 --- [RestApi_Category_Product] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T13:03:30.308+07:00  INFO 5096 --- [RestApi_Category_Product] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T13:03:30.311+07:00  INFO 5096 --- [RestApi_Category_Product] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T13:03:30.311+07:00  INFO 5096 --- [RestApi_Category_Product] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-05-25T13:03:30.315+07:00  INFO 5096 --- [RestApi_Category_Product] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
